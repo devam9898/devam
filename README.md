@@ -23,7 +23,6 @@ I'm a passionate developer experienced in building web applications, backend ser
 ## 📫 How to reach me
 
 - GitHub: [devam9898](https://github.com/devam9898)
-- (Add your email or LinkedIn here if you want)
 
 ## ⚡ Fun Fact
 
